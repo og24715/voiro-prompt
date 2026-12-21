@@ -6,7 +6,7 @@ VOICEROID、VOICEPEAK、VOICEVOX、CeVIO、Synthesizer Vなど、
 合成音声ソフトのキャラクターを対象にします。
 形式は[ncaq/blue-prompt](https://github.com/ncaq/blue-prompt)に倣っています。
 
-現在は試作段階で、収録キャラクターは彩澄しゅお1人だけです。
+現在は試作段階で、収録キャラクターは彩澄しゅおと東北きりたんの2人です。
 
 ## 想定利用環境
 
@@ -23,14 +23,14 @@ VOICEROID、VOICEPEAK、VOICEVOX、CeVIO、Synthesizer Vなど、
 ### Claude Code
 
 このリポジトリ自体がマーケットプレイスになっています。
-GitHubへ公開した後は、以下のように導入できます。
+以下のように導入できます。
 
 ```
-/plugin marketplace add <owner>/voiro-prompt
+/plugin marketplace add og24715/voiro-prompt
 /plugin install role-play@voiro-prompt
 ```
 
-公開前や手元で試す場合は、
+手元で試す場合は、
 `plugins/role-play/skills/<キャラクター>/SKILL.md`の本文を
 そのままシステムプロンプトとして使ってください。
 
@@ -49,6 +49,7 @@ GitHubへ公開した後は、以下のように導入できます。
 | スキル | キャラクター | 製品 |
 | --- | --- | --- |
 | `shuo` | 彩澄しゅお | ぴた声 / VOICEPEAK / Synthesizer V 2 AI |
+| `kiritan` | 東北きりたん | VOICEROID+ / VOICEPEAK / VOICEVOX ほか |
 
 ## blue-promptとの違い
 
