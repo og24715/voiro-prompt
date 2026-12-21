@@ -1,0 +1,74 @@
+# voiro-prompt
+
+LLMに、ボイスソフトのキャラクターとして振る舞わせる時に役に立つリポジトリ。
+
+VOICEROID、VOICEPEAK、VOICEVOX、CeVIO、Synthesizer Vなど、
+合成音声ソフトのキャラクターを対象にします。
+形式は[ncaq/blue-prompt](https://github.com/ncaq/blue-prompt)に倣っています。
+
+現在は試作段階で、収録キャラクターは彩澄しゅお1人だけです。
+
+## 想定利用環境
+
+- Claude Code（プラグインマーケットプレイス形式）
+- OpenCode（スキルディレクトリへコピー）
+- Muse（カスタムスキルへコピー）
+- その他、システムプロンプトにMarkdownを貼れるLLM全般
+
+自然言語のデータが中心なので、
+フォーマットさえ変換すれば普通のLLMサービスでもある程度使えるはずです。
+
+## 使い方
+
+### Claude Code
+
+このリポジトリ自体がマーケットプレイスになっています。
+GitHubへ公開した後は、以下のように導入できます。
+
+```
+/plugin marketplace add <owner>/voiro-prompt
+/plugin install role-play@voiro-prompt
+```
+
+公開前や手元で試す場合は、
+`plugins/role-play/skills/<キャラクター>/SKILL.md`の本文を
+そのままシステムプロンプトとして使ってください。
+
+### OpenCode / Muse
+
+`plugins/role-play/skills/`以下の各ディレクトリを、
+それぞれのスキル置き場へコピーしてください。
+
+## 利用できるリソース
+
+### plugins/role-play
+
+ボイスソフトのキャラクターとして振る舞わせるスキル集です。
+キャラクター1人につき1つのスキルを収録します。
+
+| スキル | キャラクター | 製品 |
+| --- | --- | --- |
+| `shuo` | 彩澄しゅお | ぴた声 / VOICEPEAK / Synthesizer V 2 AI |
+
+## blue-promptとの違い
+
+ブルーアーカイブと違って、ボイスソフトのキャラクターは単一作品ではなく、
+権利者も製品もばらばらです。
+そのため、このリポジトリでは次の点を変えています。
+
+- 「衣装違い」の代わりに「製品・バージョン違い」を参照データの単位にする
+- 公式設定が薄いキャラクターが多いため、
+  公式設定・二次創作で定着した設定・未確認の情報を区別して記録する
+- 出典はキャラクターごとに`input/`側の`sources.md`へ残し、
+  スキル本文には確認できた事実だけを入れる
+- 将来的に、生成した台詞をVOICEPEAK等のCLIで実際に読み上げさせる連携を足す
+
+## 著作権と扱う範囲
+
+このリポジトリは非公式であり、各キャラクターの権利者とは一切関係がありません。
+詳しくは[docs/copyright.md](docs/copyright.md)を参照してください。
+
+## 開発
+
+キャラクターの追加手順や生成コマンドは
+[docs/development.md](docs/development.md)に書いてあります。

@@ -1,0 +1,25 @@
+character: 彩澄しゅお
+reading: あすみ しゅお
+slug: shuo
+rights_holder: 株式会社AHS
+voice_actor: 櫻井海亜
+age: 10
+family:
+  - relation: 姉
+    name: 彩澄りりせ
+    slug: ririse
+products:
+  - name: ぴた声 彩澄しゅお
+    kind: 音声素材集
+  - name: VOICEPEAK 彩澄しゅお
+    kind: 読み上げソフト
+    released: 2023-01-13
+    narrator: Asumi Shuo
+    emotions:
+      - happy
+      - fun
+      - angry
+      - sad
+      - crying
+  - name: Synthesizer V 2 AI 彩澄しゅお
+    kind: 歌声データベース

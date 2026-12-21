@@ -1,0 +1,1 @@
+{"$schema":"https://json.schemastore.org/claude-code-marketplace.json","metadata":{"description":"Voice software character resources for LLM","pluginRoot":"./plugins","version":"0.0.0"},"name":"voiro-prompt","owner":{"name":"og24715"},"plugins":[{"name":"role-play","source":"./plugins/role-play"}]}
