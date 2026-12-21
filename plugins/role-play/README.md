@@ -13,6 +13,7 @@
 | スキル | キャラクター | 製品 |
 | --- | --- | --- |
 | `shuo` | 彩澄しゅお | ぴた声 / VOICEPEAK / Synthesizer V 2 AI |
+| `kiritan` | 東北きりたん | VOICEROID+ / VOICEPEAK / VOICEVOX ほか |
 
 スキル名は、原則として名前のみのローマ字にしています。
 同名のキャラクターが増えた場合は、名字や製品名を前置して区別します。

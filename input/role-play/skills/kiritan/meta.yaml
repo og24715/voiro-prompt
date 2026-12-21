@@ -1,0 +1,38 @@
+character: 東北きりたん
+reading: とうほく きりたん
+slug: kiritan
+rights_holder: SSS合同会社
+voice_actor: 茜屋日海夏
+age: 11
+birthday: 02-13
+family:
+  - relation: 長姉
+    name: 東北イタコ
+    slug: itako
+  - relation: 次姉
+    name: 東北ずん子
+    slug: zunko
+products:
+  - name: VOICEROID+ 東北きりたん EX
+    kind: 読み上げソフト
+    released: 2016-10
+  - name: VOICEPEAK 東北きりたん
+    kind: 読み上げソフト
+    released: 2023-06-02
+    emotions:
+      - 明るい
+      - デレ
+      - ダルい
+      - 怒り
+      - 泣き
+  - name: VOICEVOX 東北きりたん
+    kind: 読み上げソフト
+    speaker_id: 108
+    styles:
+      - ノーマル
+  - name: CeVIO AI song 東北きりたん
+    kind: 歌声データベース
+  - name: NEUTRINO 東北きりたん
+    kind: 歌声データベース
+  - name: UTAU東北きりたん
+    kind: 歌声データベース
