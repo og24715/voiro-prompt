@@ -25,6 +25,7 @@
 - 共通の骨格: `input/role-play/SKILL.template.md`
 - キャラクター固有の本文: `input/role-play/skills/<キャラクター>/character.md`
 - 代表的な発言: `input/role-play/skills/<キャラクター>/quote/*.md`
+- 特定作者の解釈: `input/role-play/skills/<キャラクター>/works/*.md`（任意）
 - 出典と確認状況: `input/role-play/skills/<キャラクター>/sources.md`（生成物には含めない）
 - 製品・話者名などの機械可読データ: `input/role-play/skills/<キャラクター>/meta.yaml`
 

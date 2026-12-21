@@ -5,6 +5,7 @@ Input layout:
     input/role-play/SKILL.template.md
     input/role-play/skills/<slug>/character.md   (frontmatter: name, description, caller)
     input/role-play/skills/<slug>/quote/*.md     (optional)
+    input/role-play/skills/<slug>/works/*.md     (optional, specific creators' interpretations)
 
 Output:
     plugins/role-play/skills/<slug>/SKILL.md
@@ -26,7 +27,7 @@ INPUT_SKILLS = ROOT / "input" / "role-play" / "skills"
 OUTPUT_SKILLS = ROOT / "plugins" / "role-play" / "skills"
 
 PLACEHOLDER = re.compile(r"\{\{(\w+)\}\}")
-REQUIRED_PLACEHOLDERS = {"caller", "character", "quotes"}
+REQUIRED_PLACEHOLDERS = {"caller", "character", "works", "quotes"}
 REQUIRED_FRONTMATTER = {"name", "description", "caller"}
 
 
@@ -61,7 +62,14 @@ def render(template: str, slug: str) -> str:
     else:
         quotes = ""
 
-    values = {"caller": meta["caller"], "character": character, "quotes": quotes}
+    work_files = sorted((char_dir / "works").glob("*.md")) if (char_dir / "works").is_dir() else []
+    if work_files:
+        works_body = "\n\n".join(p.read_text(encoding="utf-8").strip() for p in work_files)
+        works = f"\n# 特定作者の解釈\n\n{works_body}\n"
+    else:
+        works = ""
+
+    values = {"caller": meta["caller"], "character": character, "works": works, "quotes": quotes}
     found = set(PLACEHOLDER.findall(template))
     if found != REQUIRED_PLACEHOLDERS:
         raise SystemExit(

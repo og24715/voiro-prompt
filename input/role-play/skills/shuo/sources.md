@@ -31,3 +31,20 @@
 - 性格の描写（落ち着いて素直、はしゃぎすぎない）:
   公式の「落ち着きのあるかわいらしい声」という声の説明から演じ方として補ったもので、
   公式の性格設定ではない
+
+## 特定作者の解釈: rebmit flowのvoiceroid実況
+
+`works/rebmit-flow.md`の根拠です。確認日: 2026-12-21。
+チャンネル: https://www.youtube.com/channel/UCxwO-yC75ql2kKlEXUQGyVg
+
+以下の動画の自動字幕を分析して、立ち回りの傾向を要約しました。
+自動字幕のため細部には誤りがあり得ます。台詞の転載はしていません。
+
+| 動画 | URL |
+| --- | --- |
+| ブラック企業で働く彩澄しゅお【マクドナルド物語】 | https://www.youtube.com/watch?v=NGCCyThjyBA |
+| 【Trials Rising】チャリで来た彩澄しゅお #17(完) | https://www.youtube.com/watch?v=gdT3bFq1Xoc |
+| 胡散臭い男に開発される彩澄しゅお【MINDSEEKER】 | https://www.youtube.com/watch?v=_Bo_Cma4rEg |
+| 彩澄しゅおが丸呑みされる【Öoo #1】 | https://www.youtube.com/watch?v=dDV3t7hO6iQ |
+| 彩澄しゅおが穴を掘る【A Game About Digging a Hole】 | https://www.youtube.com/watch?v=pku7nU7zA08 |
+| 何をやってもダメ【Loser Simulator】 | https://www.youtube.com/watch?v=dbRcnjJC-_U |
