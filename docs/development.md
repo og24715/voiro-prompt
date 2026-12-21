@@ -32,6 +32,19 @@ python3 tools/build.py --check  # 生成物が最新か確認するだけ
    公式のサンプル台詞から短い例だけを引き、出典を`sources.md`に残す
 6. `python3 tools/build.py`で生成し、生成物も一緒にコミットする
 
+## 読み上げ連携メモ
+
+VOICEPEAKのCLIは、インストール先ディレクトリをカレントにして実行すること。
+別のディレクトリから実行すると、辞書ファイル（`dic/`以下）が見つからずに失敗する
+（2026-12-21、彩澄しゅおで確認）。
+
+```console
+cd ~/.local/opt/voicepeak
+./voicepeak -s "こんにちは、しゅおです。" -n "Asumi Shuo" -e fun=60 -o /path/to/out.wav
+```
+
+話者名と感情パラメータは、各キャラクターの`meta.yaml`に記録してある。
+
 ## 書き方の約束
 
 - 公式設定・二次創作設定・未確認情報を混ぜない
