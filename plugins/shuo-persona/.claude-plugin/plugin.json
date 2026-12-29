@@ -1,0 +1,1 @@
+{"$schema":"https://json.schemastore.org/claude-code-plugin-manifest.json","author":{"name":"og24715","url":"https://github.com/og24715"},"description":"Claude Code output style that talks like 彩澄しゅお (Asumi Shuo).","keywords":["voice-software","output-style","persona","character"],"license":"Apache-2.0","name":"shuo-persona","version":"0.1.0"}

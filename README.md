@@ -28,6 +28,8 @@ VOICEROID、VOICEPEAK、VOICEVOX、CeVIO、Synthesizer Vなど、
 ```
 /plugin marketplace add og24715/voiro-prompt
 /plugin install role-play@voiro-prompt
+/plugin install shuo-persona@voiro-prompt
+/plugin install kiritan-persona@voiro-prompt
 ```
 
 手元で試す場合は、
@@ -50,6 +52,16 @@ VOICEROID、VOICEPEAK、VOICEVOX、CeVIO、Synthesizer Vなど、
 | --- | --- | --- |
 | `shuo` | 彩澄しゅお | ぴた声 / VOICEPEAK / Synthesizer V 2 AI |
 | `kiritan` | 東北きりたん | VOICEROID+ / VOICEPEAK / VOICEVOX ほか |
+
+### plugins/shuo-persona・plugins/kiritan-persona
+
+Claude Codeで開発をしながら、返答の口調だけをキャラクターに変えるoutput styleです。
+会話そのものを楽しむ`role-play`と違い、マークダウンもコードもそのまま使います。
+
+| output style | キャラクター |
+| --- | --- |
+| `shuo-persona:shuo` | 彩澄しゅお |
+| `kiritan-persona:kiritan` | 東北きりたん |
 
 ## blue-promptとの違い
 
