@@ -48,6 +48,35 @@ cd ~/.local/opt/voicepeak
 
 話者名と感情パラメータは、各キャラクターの`meta.yaml`に記録してある。
 
+### Macで読み上げる
+
+2026-12-29に、しゅおとVOICEVOXの東北きりたんで合成を確認。
+
+VOICEPEAKはアプリの中の実行ファイルを呼ぶ。
+カレントディレクトリはどこでもよい。
+
+```console
+/Applications/voicepeak.app/Contents/MacOS/voicepeak -s "こんにちは、しゅおです。" -n "Asumi Shuo" -e fun=60 -o /tmp/shuo.wav
+afplay /tmp/shuo.wav
+```
+
+1回に渡せるのは140字まで。超えると合成せずにエラーになるので、文を分けて呼ぶ。
+
+VOICEVOXはアプリにエンジンが入っているので、別に用意しなくてよい。
+使う時だけエンジンを起動し、終わったら`Ctrl+C`で止める。
+
+```console
+/Applications/VOICEVOX.app/Contents/Resources/vv-engine/run --host 127.0.0.1 --port 50021
+```
+
+別のターミナルから合成して再生する。
+
+```console
+curl -s -X POST -G http://127.0.0.1:50021/audio_query --data-urlencode "text=こんにちは、きりたんです。" -d speaker=108 -o /tmp/query.json
+curl -s -X POST -H "Content-Type: application/json" -d @/tmp/query.json "http://127.0.0.1:50021/synthesis?speaker=108" -o /tmp/kiritan.wav
+afplay /tmp/kiritan.wav
+```
+
 ## 書き方の約束
 
 - 公式設定・二次創作設定・未確認情報を混ぜない
